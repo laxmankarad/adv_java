@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.demo.InvalidSalaryException&apos; to &apos;InvalidAmountException&apos;&#x0D;&#x0A;- Original project: &apos;SelfAssignQ12&apos;&#x0D;&#x0A;- Original element: &apos;com.demo.InvalidSalaryException&apos;&#x0D;&#x0A;- Renamed element: &apos;com.demo.InvalidAmountException&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;InvalidSalaryException&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.demo{InvalidSalaryException.java[InvalidSalaryException" matchStrategy="1" name="InvalidAmountException" qualified="false" references="true" similarDeclarations="false" stamp="1776425840851" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,44 @@
+package com.demo.service;
+
+import java.util.List;
+
+import com.demo.dao.ProductDao;
+import com.demo.dao.ProductDaoImpI;
+import com.demo.model.Product;
+
+public class ProductServiceImpl implements ProductService{
+        private ProductDao pdao;
+
+		public ProductServiceImpl() {
+		
+			this.pdao = new ProductDaoImpI();
+		}
+
+		@Override
+		public List<Product> getAll() {
+			return pdao.findAll();
+		}
+
+		@Override
+		public boolean addProduct(Product p) {
+			return pdao.saveProduct(p);
+		}
+
+		@Override
+		public Product getById(int pid) {
+			return pdao.findById(pid);
+		}
+
+		@Override
+		public boolean deleteById(int pid) {
+			// TODO Auto-generated method stub
+			return false;
+		}
+
+		@Override
+		public boolean updateById(Product p) {
+			// TODO Auto-generated method stub
+			return false;
+		}
+        
+}

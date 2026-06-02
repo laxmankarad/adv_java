@@ -1,0 +1,14 @@
+127.0.0.1 - - [25/May/2026:15:23:11 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [25/May/2026:15:23:12 +0530] "GET /MyFirstServletTest/ HTTP/1.1" 200 298
+0:0:0:0:0:0:0:1 - - [25/May/2026:15:23:12 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [25/May/2026:15:31:32 +0530] "GET /MyFirstServletTest/ HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [25/May/2026:15:31:32 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [25/May/2026:16:14:46 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [25/May/2026:16:14:46 +0530] "GET /AdvanceProductCrudDemoServlet/ HTTP/1.1" 404 786
+0:0:0:0:0:0:0:1 - - [25/May/2026:16:14:46 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [25/May/2026:16:21:54 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [25/May/2026:16:21:55 +0530] "GET /AdvanceProductCrudDemoServlet/LoginForm.html HTTP/1.1" 200 497
+0:0:0:0:0:0:0:1 - - [25/May/2026:16:22:34 +0530] "POST /AdvanceProductCrudDemoServlet/login HTTP/1.1" 200 531
+127.0.0.1 - - [25/May/2026:16:25:13 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [25/May/2026:16:25:13 +0530] "GET /AdvanceProductCrudDemoServlet/LoginForm.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [25/May/2026:16:25:13 +0530] "GET /favicon.ico HTTP/1.1" 404 763
